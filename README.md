@@ -1,8 +1,7 @@
-- 👋 Hi, I’m Dayuan Chen
-- 👀 I’m interested in Robotics
-- 📫 I'm a Phd Student at Tohoku University. 
+PhD in Robotics,
+Embodient Intelligence R&D Scientist at Noematrix.
 
-https://srd.mech.tohoku.ac.jp/en/
+https://leledeyuan.github.io
 
 <!---
 leledeyuan00/leledeyuan00 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
